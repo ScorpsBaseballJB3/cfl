@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CFL History · Est. 2013</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b1020;--panel:#121a30;--line:#24304f;--ink:#e8ecf6;--mut:#8f9bb8;--gold:#f5c451;--gold2:#b8892a;--silver:#c9d2e3;--bronze:#d08a4e;--red:#ff6b6b;--grn:#4ade80}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(1200px 600px at 50% -200px,#1d2a52,transparent),var(--bg);color:var(--ink);font:15px/1.45 Inter,system-ui,sans-serif}
+h1,h2,h3,.os{font-family:Oswald,Impact,sans-serif;letter-spacing:.02em;text-transform:uppercase;margin:0}
+a{color:inherit}
+.wrap{max-width:1100px;margin:0 auto;padding:0 16px}
+nav{position:sticky;top:0;z-index:5;background:rgba(11,16,32,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:6px;overflow-x:auto;padding:10px 16px}
+nav a{white-space:nowrap;text-decoration:none;padding:6px 12px;border-radius:99px;background:var(--panel);border:1px solid var(--line);font-weight:600;font-size:13px}
+nav a:hover{border-color:var(--gold);color:var(--gold)}
+header{text-align:center;padding:48px 0 28px}
+header .cup{font-size:56px;filter:drop-shadow(0 6px 18px rgba(245,196,81,.45))}
+header h1{font-size:clamp(40px,9vw,76px);line-height:1;background:linear-gradient(180deg,#fff3c9,var(--gold) 55%,var(--gold2));-webkit-background-clip:text;background-clip:text;color:transparent}
+header p{color:var(--mut);margin:8px 0 0;font-weight:600}
+.chips{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:18px}
+.chip{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 16px;min-width:110px}
+.chip b{display:block;font:700 26px Oswald,sans-serif;color:var(--gold)}.chip span{font-size:12px;color:var(--mut);text-transform:uppercase;font-weight:600}
+section{padding:34px 0}
+section>h2{font-size:30px;margin-bottom:4px}
+.sub{color:var(--mut);margin:0 0 18px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:16px}
+/* live */
+.live{display:flex;gap:8px;overflow-x:auto;padding:12px}
+.live div{flex:0 0 auto;background:#0e1528;border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:13px}
+.live b{color:var(--gold);font-family:Oswald}
+/* banners */
+.banners{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
+.banner{position:relative;padding:18px 12px 30px;text-align:center;background:linear-gradient(180deg,#1b2850,#121a30);border:1px solid var(--gold2);clip-path:polygon(0 0,100% 0,100% 88%,50% 100%,0 88%);box-shadow:inset 0 0 0 2px rgba(245,196,81,.12)}
+.banner .yr{font:700 30px Oswald;color:var(--gold)}.banner .who{font-weight:800;font-size:16px;margin-top:2px}
+.banner .tm{color:var(--mut);font-size:12px;min-height:32px}.banner .rec{font:600 13px Oswald;color:var(--silver);margin-top:4px}
+.rings{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.ring{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 14px;display:flex;align-items:center;gap:10px;font-weight:700}
+.ring .r{color:var(--gold);letter-spacing:2px}
+/* tables */
+.tbl{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{font:600 12px Inter;text-transform:uppercase;color:var(--mut);text-align:right;padding:10px 8px;border-bottom:2px solid var(--line);cursor:pointer;white-space:nowrap;user-select:none}
+th:first-child,th:nth-child(2),td:first-child,td:nth-child(2){text-align:left}
+th.on{color:var(--gold)}
+td{padding:9px 8px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+tr:hover td{background:rgba(255,255,255,.03)}
+td .nm{font-weight:800}td .tm{color:var(--mut);font-size:12px;display:block}
+.me td{background:rgba(245,196,81,.07)}
+.bar{display:inline-block;height:6px;border-radius:3px;background:linear-gradient(90deg,var(--gold2),var(--gold));vertical-align:middle;margin-left:6px}
+.f1{color:var(--gold);font-weight:800}.f2{color:var(--silver);font-weight:800}.f3{color:var(--bronze);font-weight:800}
+/* awards */
+.awards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.aw{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px;position:relative;overflow:hidden}
+.aw .ic{font-size:30px}.aw h3{font-size:17px;color:var(--gold);margin:6px 0 4px}
+.aw .who{font-weight:800;font-size:18px}.aw .det{color:var(--mut);font-size:13px;margin-top:4px}
+.aw.roast{border-color:#4b2430;background:linear-gradient(180deg,#22141c,var(--panel))}.aw.roast h3{color:var(--red)}
+/* profiles */
+.profiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px}
+.pf{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px}
+.pf.me{border-color:var(--gold)}
+.pf .top{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.pf h3{font-size:24px}.pf .rr{color:var(--gold);letter-spacing:3px;font-size:18px}
+.pf .names{color:var(--mut);font-size:12px;margin:2px 0 10px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:10px}
+.stats div{background:#0e1528;border-radius:10px;padding:8px 4px;text-align:center}
+.stats b{display:block;font:700 19px Oswald}.stats span{font-size:10px;color:var(--mut);text-transform:uppercase;font-weight:600}
+.pf .roastline{font-size:13.5px;border-left:3px solid var(--gold);padding-left:10px;margin:10px 0 6px}
+.pf .bw{font-size:12.5px;color:var(--mut)}.pf .bw b{color:var(--ink)}
+svg.spark{width:100%;height:74px;display:block}
+/* seasons */
+.tabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:10px}
+.tabs button{font:700 15px Oswald;background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:8px 14px;cursor:pointer}
+.tabs button.on{background:var(--gold);color:#1a1300;border-color:var(--gold)}
+.podium{display:flex;gap:10px;margin:6px 0 14px;flex-wrap:wrap}
+.podium div{flex:1;min-width:140px;border-radius:12px;padding:12px;background:#0e1528;border:1px solid var(--line)}
+.podium .p1{border-color:var(--gold)}.podium .p2{border-color:var(--silver)}.podium .p3{border-color:var(--bronze)}
+.podium small{display:block;color:var(--mut);font-weight:700;text-transform:uppercase;font-size:11px}
+footer{color:var(--mut);font-size:12px;text-align:center;padding:30px 0 50px}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+<a href="#trophies">🏆 Trophy Room</a><a href="#alltime">📊 All-Time</a><a href="#awards">🔥 Awards</a><a href="#managers">👤 Managers</a><a href="#seasons">📅 Seasons</a>
+</div></nav>
+<div class="wrap">
+<header>
+<div class="cup">🏆</div>
+<h1>CFL History</h1>
+<p>Yahoo Fantasy Football · Est. 2013 · 13 seasons in the books</p>
+<div class="chips" id="chips"></div>
+</header>
+
+<div class="panel"><div style="padding:12px 14px 0" class="os">🔴 2026 so far <span style="color:var(--mut);font-size:13px;text-transform:none;font-family:Inter">(not counted below)</span></div><div class="live" id="live"></div></div>
+
+<section id="trophies">
+<h2>🏆 Trophy Room</h2><p class="sub">Every champion, banner by banner.</p>
+<div class="banners" id="banners"></div>
+<div class="rings" id="rings"></div>
+</section>
+
+<section id="alltime">
+<h2>📊 All-Time Standings</h2><p class="sub">Regular-season records, 2013–2025. Tap a column to sort.</p>
+<div class="panel tbl"><table id="at"></table></div>
+</section>
+
+<section id="awards">
+<h2>🔥 Record Book & Awards</h2><p class="sub">The glory, and the receipts.</p>
+<div class="awards" id="aw"></div>
+</section>
+
+<section id="managers">
+<h2>👤 Manager Profiles</h2><p class="sub">Dot chart = where they finished each year (top = 1st). Gold dot = ring.</p>
+<div class="profiles" id="pf"></div>
+</section>
+
+<section id="seasons">
+<h2>📅 Season by Season</h2><p class="sub">Final finish, regular-season record and points for.</p>
+<div class="tabs" id="tabs"></div>
+<div id="season"></div>
+</section>
+<footer>Pulled from the Yahoo league archives · Playoffs = top-6 finish · Updated Dec 2026</footer>
+</div>
+<script>
+const DATA={"seasons":{"2013":[{"f":1,"m":"Steve-o","t":"Steve-o's squad","w":9,"l":4,"p":1592.48},{"f":2,"m":"Andrew","t":"Buckets","w":8,"l":5,"p":1688.26},{"f":3,"m":"Derek","t":"D's Double D's","w":11,"l":2,"p":1725.32},{"f":4,"m":"Kyle","t":"Kyle's Team","w":7,"l":6,"p":1468.94},{"f":5,"m":"Dylan","t":"Dylan's Fine Team","w":7,"l":6,"p":1655.12},{"f":6,"m":"Andreas","t":"Tyrone Biggums","w":9,"l":4,"p":1540.54},{"f":7,"m":"CJ","t":"The Anchor-Chucks","w":4,"l":9,"p":1634.96},{"f":8,"m":"Brent","t":"Cheeseburger Eddy","w":6,"l":7,"p":1558.92},{"f":9,"m":"Mark Silva","t":"Mark Silva's Team","w":6,"l":7,"p":1597.24},{"f":10,"m":"Joe","t":"Grape Clutchmasters","w":6,"l":7,"p":1562.64},{"f":11,"m":"Matthew","t":"Revis and Woodhead","w":1,"l":12,"p":1285.4},{"f":12,"m":"Tyler Duffy","t":"Tyler Duffy's Team","w":4,"l":9,"p":1334.54}],"2014":[{"f":1,"m":"Matthew","t":"PassTheBlountLeVeon","w":9,"l":4,"p":1649.6},{"f":2,"m":"Tyler Duffy","t":"Footstep falcos","w":9,"l":4,"p":1739.68},{"f":3,"m":"Dylan","t":"Dylan's Fine Team","w":9,"l":4,"p":1627.34},{"f":4,"m":"Derek","t":"D's Double D's","w":7,"l":6,"p":1736.36},{"f":5,"m":"CJ","t":"Lester's Side-Kick","w":8,"l":5,"p":1650.86},{"f":6,"m":"Brad","t":"Paul Blart JamaalCop","w":7,"l":6,"p":1608.78},{"f":7,"m":"Andrew","t":"Buckets","w":3,"l":10,"p":1417.94},{"f":8,"m":"Steve-o","t":"Steve-o's squad","w":4,"l":9,"p":1511.06},{"f":9,"m":"Skip & Collin","t":"Skippers","w":6,"l":7,"p":1736.8},{"f":10,"m":"Andrew (Money Team)","t":"The Money Team","w":6,"l":7,"p":1484.12},{"f":11,"m":"J","t":"Jeffy Manziel","w":6,"l":7,"p":1454.9},{"f":12,"m":"Joe","t":"Kollege","w":4,"l":9,"p":1553.22}],"2015":[{"f":1,"m":"CJ","t":"Deflate Goodell","w":8,"l":5,"p":1567.26},{"f":2,"m":"Matthew","t":"PassTheBlountLeVeon","w":10,"l":3,"p":1757.04},{"f":3,"m":"Skip & Collin","t":"Skippers","w":9,"l":4,"p":1600.02},{"f":4,"m":"Dylan","t":"Dylan's Fine Team","w":10,"l":3,"p":1875.86},{"f":5,"m":"Justin","t":"Right Outta Here","w":8,"l":5,"p":1738.14},{"f":6,"m":"J","t":"Jeffy Manziel","w":6,"l":7,"p":1548.98},{"f":7,"m":"Steve-o","t":"Steve-o's squad","w":5,"l":8,"p":1554.88},{"f":8,"m":"Tyler Duffy","t":"Footstep falcos","w":6,"l":7,"p":1531.26},{"f":9,"m":"Joe","t":"Kollege","w":6,"l":7,"p":1395.14},{"f":10,"m":"Kyle","t":"Flo-Bot","w":5,"l":8,"p":1479.08},{"f":11,"m":"Andrew","t":"Buckets","w":4,"l":9,"p":1466.66},{"f":12,"m":"Derek","t":"D's Double D's","w":1,"l":12,"p":1236.0}],"2016":[{"f":1,"m":"Andrew","t":"Buckets","w":7,"l":6,"p":1747.92},{"f":2,"m":"Skip & Collin","t":"Skippers","w":10,"l":3,"p":1724.46},{"f":3,"m":"Dylan","t":"Dylan's Fine Team","w":8,"l":5,"p":1680.22},{"f":4,"m":"Tyler Duffy","t":"Footstep falcos","w":7,"l":6,"p":1642.92},{"f":5,"m":"J","t":"Jeffy Manziel","w":7,"l":6,"p":1510.78},{"f":6,"m":"Derek","t":"D's Double D's","w":7,"l":6,"p":1406.6},{"f":7,"m":"Justin","t":"Right Outta Here","w":5,"l":8,"p":1682.96},{"f":8,"m":"Zachary","t":"This is Sparta","w":6,"l":7,"p":1459.9},{"f":9,"m":"Joe","t":"Kollege","w":6,"l":7,"p":1692.18},{"f":10,"m":"Steve-o","t":"Steve-o's squad","w":6,"l":7,"p":1531.44},{"f":11,"m":"CJ","t":"Blu Balls of Destiny","w":4,"l":9,"p":1431.96},{"f":12,"m":"Matthew","t":"BortlestarGallactica","w":5,"l":8,"p":1439.14}],"2017":[{"f":1,"m":"CJ","t":"The Dipsters","w":7,"l":6,"p":1501.82},{"f":2,"m":"Joe","t":"Kollege","w":8,"l":5,"p":1445.98},{"f":3,"m":"Zachary","t":"The Tune Squad","w":12,"l":1,"p":1660.9},{"f":4,"m":"Andrew","t":"Buckets","w":7,"l":6,"p":1407.3},{"f":5,"m":"Dylan","t":"Dylan's Fine Team","w":7,"l":6,"p":1546.18},{"f":6,"m":"Tyler Duffy","t":"Footstep falcos","w":7,"l":6,"p":1408.04},{"f":7,"m":"Justin","t":"Right Outta Here","w":6,"l":7,"p":1614.26},{"f":8,"m":"Derek","t":"D's Double D's","w":6,"l":7,"p":1577.06},{"f":9,"m":"J","t":"Jeffy Manziel","w":5,"l":8,"p":1339.1},{"f":10,"m":"Skip & Collin","t":"Skippers","w":2,"l":11,"p":1278.48},{"f":11,"m":"Steve-o","t":"Steve-o's squad","w":5,"l":8,"p":1601.4},{"f":12,"m":"Matthew","t":"All I Do Is Winston","w":6,"l":7,"p":1373.6}],"2018":[{"f":1,"m":"Andrew","t":"Buckets","w":8,"l":5,"p":1752.14},{"f":2,"m":"CJ","t":"The Dipsters","w":11,"l":2,"p":1850.0},{"f":3,"m":"Derek","t":"D's Double D's","w":7,"l":6,"p":1742.78},{"f":4,"m":"Tyler Duffy","t":"Why not us","w":8,"l":5,"p":1662.18},{"f":5,"m":"Joe","t":"Kollege","w":7,"l":6,"p":1703.34},{"f":6,"m":"Skip & Collin","t":"Skippers","w":8,"l":5,"p":1662.12},{"f":7,"m":"J","t":"Jeffy Manziel","w":6,"l":7,"p":1594.8},{"f":8,"m":"Justin","t":"Right Outta Here","w":6,"l":7,"p":1692.88},{"f":9,"m":"Steve-o","t":"Steve-o's squad","w":4,"l":9,"p":1759.14},{"f":10,"m":"Dylan","t":"Dylan's Fine Team","w":5,"l":8,"p":1561.82},{"f":11,"m":"Matthew","t":"PassTheBlountLeVeon","w":5,"l":8,"p":1503.8},{"f":12,"m":"Zachary","t":"The Tune Squad","w":3,"l":10,"p":1392.6}],"2019":[{"f":1,"m":"CJ","t":"The Dipsters","w":8,"l":5,"p":1735.62},{"f":2,"m":"Dylan","t":"Dylan's Fine Team","w":7,"l":6,"p":1729.88},{"f":3,"m":"Joe","t":"Kollege","w":8,"l":5,"p":1744.12},{"f":4,"m":"Steve-o","t":"Steve-o's squad","w":8,"l":5,"p":1771.46},{"f":5,"m":"Zachary","t":"The King Slayers","w":8,"l":5,"p":1580.62},{"f":6,"m":"Derek","t":"D's Double D's","w":7,"l":6,"p":1541.94},{"f":7,"m":"Tyler Duffy","t":"Why not us","w":6,"l":7,"p":1401.78},{"f":8,"m":"Matthew","t":"PassTheBlountLeVeon","w":2,"l":11,"p":1398.62},{"f":9,"m":"Andrew","t":"Buckets","w":7,"l":6,"p":1520.4},{"f":10,"m":"J","t":"Jeffy Manziel","w":6,"l":7,"p":1540.3},{"f":11,"m":"Skip & Collin","t":"Skippers","w":6,"l":7,"p":1471.52},{"f":12,"m":"Justin","t":"Right Outta Here","w":5,"l":8,"p":1462.46}],"2020":[{"f":1,"m":"Matthew","t":"PassTheBlountLeVeon","w":10,"l":3,"p":1749.72},{"f":2,"m":"J","t":"The IR FACTORY","w":8,"l":5,"p":1650.8},{"f":3,"m":"CJ","t":"The Dipsters","w":7,"l":6,"p":1833.02},{"f":4,"m":"Skip & Collin","t":"Skippers","w":8,"l":5,"p":1689.3},{"f":5,"m":"Joe","t":"Kollege","w":8,"l":5,"p":1626.82},{"f":6,"m":"Nick","t":"Cleveland Steamers","w":7,"l":6,"p":1544.88},{"f":7,"m":"Tyler Duffy","t":"Why not us","w":5,"l":8,"p":1643.7},{"f":8,"m":"Derek","t":"D's Double D's","w":5,"l":8,"p":1653.02},{"f":9,"m":"Steve-o","t":"Steve-o's squad","w":7,"l":6,"p":1529.9},{"f":10,"m":"Andrew","t":"Buckets","w":6,"l":7,"p":1549.5},{"f":11,"m":"Zachary","t":"The Tune Squad","w":2,"l":11,"p":1266.56},{"f":12,"m":"Dylan","t":"Dylan's Fine Team","w":5,"l":8,"p":1569.1}],"2021":[{"f":1,"m":"Skip & Collin","t":"Skippers","w":10,"l":4,"p":1915.9},{"f":2,"m":"Steve-o","t":"Steve-o's squad","w":9,"l":5,"p":1897.46},{"f":3,"m":"Andrew","t":"Buckets","w":8,"l":6,"p":1781.6},{"f":4,"m":"Joe","t":"Kollege","w":8,"l":6,"p":1755.4},{"f":5,"m":"Derek","t":"D's Double D's","w":8,"l":6,"p":1768.6},{"f":6,"m":"Zachary","t":"The King Slayers","w":7,"l":7,"p":1681.02},{"f":7,"m":"Nick","t":"Cleveland Steamers","w":7,"l":7,"p":1630.56},{"f":8,"m":"Dylan","t":"Dylan's Fine Team","w":7,"l":7,"p":1665.92},{"f":9,"m":"Matthew","t":"PassTheBlountLeVeon","w":6,"l":8,"p":1781.06},{"f":10,"m":"CJ","t":"The Dipsters","w":6,"l":8,"p":1641.24},{"f":11,"m":"Tyler Duffy","t":"Why not us","w":2,"l":12,"p":1527.62},{"f":12,"m":"J","t":"The IR FACTORY","w":6,"l":8,"p":1633.08}],"2022":[{"f":1,"m":"Matthew","t":"PassTheBlountLeVeon","w":11,"l":3,"p":1829.34},{"f":2,"m":"Tyler Duffy","t":"Why not us","w":9,"l":5,"p":1793.52},{"f":3,"m":"Andrew","t":"Buckets","w":8,"l":6,"p":1818.64},{"f":4,"m":"Derek","t":"D's Double D's","w":10,"l":4,"p":1805.74},{"f":5,"m":"Steve-o","t":"Steve-o's squad","w":9,"l":5,"p":1781.06},{"f":6,"m":"CJ","t":"The Dipsters","w":8,"l":6,"p":1802.18},{"f":7,"m":"J","t":"The IR FACTORY","w":8,"l":6,"p":1798.12},{"f":8,"m":"Skip & Collin","t":"Skippers","w":7,"l":7,"p":1598.8},{"f":9,"m":"Andreas","t":"Woonsocket Rockets","w":2,"l":12,"p":1401.26},{"f":10,"m":"Dylan","t":"Dylan's Fine Team","w":6,"l":8,"p":1597.94},{"f":11,"m":"Joe","t":"Kollege","w":5,"l":9,"p":1441.42},{"f":12,"m":"Zachary","t":"Sunday Service","w":1,"l":13,"p":1302.02}],"2023":[{"f":1,"m":"Steve-o","t":"Steve-o's squad","w":8,"l":6,"p":1530.14},{"f":2,"m":"CJ","t":"The Dipsters","w":10,"l":4,"p":1754.58},{"f":3,"m":"J","t":"The IR FACTORY","w":10,"l":4,"p":1799.66},{"f":4,"m":"Matthew","t":"PassTheBlountLeVeon","w":9,"l":5,"p":1817.0},{"f":5,"m":"Tyler Duffy","t":"Why not us","w":9,"l":5,"p":1757.02},{"f":6,"m":"Skip & Collin","t":"Skippers","w":7,"l":7,"p":1708.16},{"f":7,"m":"Andrew","t":"Buckets","w":5,"l":9,"p":1399.6},{"f":8,"m":"Joe","t":"Kollege","w":7,"l":7,"p":1637.28},{"f":9,"m":"Derek","t":"D's Double D's","w":3,"l":11,"p":1545.02},{"f":10,"m":"Zachary","t":"The Tune Squad","w":7,"l":7,"p":1647.88},{"f":11,"m":"Andreas","t":"Sssssmokin'","w":4,"l":10,"p":1536.56},{"f":12,"m":"Dylan","t":"Dylan's Fine Team","w":5,"l":9,"p":1601.66}],"2024":[{"f":1,"m":"Tyler Duffy","t":"Why not us","w":10,"l":4,"p":1773.68},{"f":2,"m":"CJ","t":"The Dipsters","w":9,"l":5,"p":1786.98},{"f":3,"m":"Steve-o","t":"Steve-o's squad","w":7,"l":7,"p":1796.56},{"f":4,"m":"Matthew","t":"PassTheBlountLeVeon","w":9,"l":5,"p":1960.56},{"f":5,"m":"Jacob","t":"The Other Guys","w":7,"l":7,"p":1785.44},{"f":6,"m":"Zachary","t":"The Tune Squad","w":7,"l":7,"p":1699.86},{"f":7,"m":"Andreas","t":"Sssssmokin'","w":3,"l":11,"p":1498.44},{"f":8,"m":"Joe","t":"Kollege","w":7,"l":7,"p":1650.3},{"f":9,"m":"Skip & Collin","t":"Skippers","w":5,"l":9,"p":1575.32},{"f":10,"m":"Dylan","t":"Dylan's Fine Team","w":7,"l":7,"p":1634.56},{"f":11,"m":"J","t":"The IR FACTORY","w":6,"l":8,"p":1595.94},{"f":12,"m":"Andrew","t":"Buckets","w":7,"l":7,"p":1622.42}],"2025":[{"f":1,"m":"Steve-o","t":"Steve-o's squad","w":8,"l":6,"p":1717.7},{"f":2,"m":"Joe","t":"Kollege","w":9,"l":5,"p":1813.96},{"f":3,"m":"Dylan","t":"Dylan's Fine Team","w":10,"l":4,"p":1738.34},{"f":4,"m":"Matthew","t":"PassTheBlountLeVeon","w":8,"l":6,"p":1736.18},{"f":5,"m":"J","t":"The IR FACTORY","w":7,"l":7,"p":1856.7},{"f":6,"m":"Tyler Duffy","t":"Why not us","w":7,"l":7,"p":1648.42},{"f":7,"m":"Andrew","t":"Buckets","w":7,"l":7,"p":1639.06},{"f":8,"m":"Jacob","t":"The Other Guys","w":7,"l":7,"p":1557.48},{"f":9,"m":"CJ","t":"The Dipsters","w":5,"l":9,"p":1605.0},{"f":10,"m":"Skip & Collin","t":"Skippers","w":7,"l":7,"p":1575.38},{"f":11,"m":"Ryan","t":"Dunder Mifflin","w":7,"l":7,"p":1509.14},{"f":12,"m":"Zachary","t":"The Tune Squad","w":2,"l":12,"p":1297.34}]},"now":[{"f":1,"m":"Matthew","t":"PassTheBlountLeVeon","w":10,"l":2,"p":1662.32},{"f":2,"m":"Andrew","t":"Buckets","w":9,"l":3,"p":1471.84},{"f":3,"m":"Jacob","t":"The Other Guys","w":7,"l":5,"p":1655.24},{"f":4,"m":"Joe","t":"Kollege","w":7,"l":5,"p":1651.28},{"f":5,"m":"Skip & Collin","t":"Skippers","w":7,"l":5,"p":1366.16},{"f":6,"m":"Ryan","t":"Dunder Mifflin","w":5,"l":7,"p":1575.52},{"f":7,"m":"CJ","t":"The Dipsters","w":5,"l":7,"p":1410.54},{"f":8,"m":"Tyler Duffy","t":"Why not us","w":5,"l":7,"p":1381.78},{"f":9,"m":"J","t":"The IR FACTORY","w":5,"l":7,"p":1349.52},{"f":10,"m":"Steve-o","t":"Steve-o's squad","w":4,"l":8,"p":1370.42},{"f":11,"m":"Dylan","t":"Dylan's Fine Team","w":4,"l":8,"p":1267.68},{"f":12,"m":"Zachary","t":"The Tune Squad","w":4,"l":8,"p":1253.1}]};
+const S=DATA.seasons,YRS=Object.keys(S).map(Number).sort();
+const ME="Joe";
+const fmt=n=>n.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2});
+const pct=(w,l)=>(w/(w+l)).toFixed(3).replace(/^0/,'');
+const fc=f=>f<=3?'f'+f:'';
+const ord=f=>f+(f==1?'st':f==2?'nd':f==3?'rd':'th');
+// aggregate
+const M={};
+YRS.forEach(y=>S[y].forEach(r=>{const a=M[r.m]??={m:r.m,s:0,w:0,l:0,p:0,t:[],f2:0,f3:0,po:0,teams:new Set(),hist:{}};
+a.s++;a.w+=r.w;a.l+=r.l;a.p+=r.p;if(r.f==1)a.t.push(y);if(r.f==2)a.f2++;if(r.f==3)a.f3++;if(r.f<=6)a.po++;a.teams.add(r.t);a.hist[y]=r}));
+const MG=Object.values(M);MG.forEach(a=>{a.pct=a.w/(a.w+a.l);a.avg=a.p/a.s;a.rings=a.t.length});
+const all=YRS.flatMap(y=>S[y].map(r=>({...r,y})));
+// chips
+const champs=YRS.map(y=>S[y][0]);
+document.getElementById('chips').innerHTML=[[YRS.length,'Seasons'],[MG.length,'Managers'],[new Set(champs.map(c=>c.m)).size,'Different champs'],[fmt(Math.max(...all.map(r=>r.p))).split('.')[0],'Best season PF']].map(([b,s])=>`<div class="chip"><b>${b}</b><span>${s}</span></div>`).join('');
+document.getElementById('live').innerHTML=DATA.now.map(r=>`<div><b>${r.f}.</b> ${r.t} <span style="color:var(--mut)">${r.w}-${r.l}</span></div>`).join('');
+// banners
+document.getElementById('banners').innerHTML=YRS.slice().reverse().map(y=>{const c=S[y][0];return `<div class="banner"><div class="yr">${y}</div><div class="who">${c.m}</div><div class="tm">${c.t}</div><div class="rec">${c.w}-${c.l} · ${fmt(c.p)} PF</div></div>`}).join('');
+document.getElementById('rings').innerHTML=MG.filter(a=>a.rings).sort((a,b)=>b.rings-a.rings||a.t[0]-b.t[0]).map(a=>`<div class="ring"><span class="r">${'💍'.repeat(a.rings)}</span>${a.m} <span style="color:var(--mut);font-weight:600">${a.t.map(y=>"'"+String(y).slice(2)).join(', ')}</span></div>`).join('');
+// all-time table
+const COLS=[['#',null],['Manager','m'],['Yrs','s'],['W-L','w'],['Pct','pct'],['💍','rings'],['2nd','f2'],['3rd','f3'],['Playoffs','po'],['Avg PF','avg']];
+let sk='rings',sd=-1;
+function drawAT(){const rows=MG.slice().sort((a,b)=>sk=='m'?a.m.localeCompare(b.m)*sd*-1:(b[sk]-a[sk])*-sd||(b.rings-a.rings)||(b.pct-a.pct));
+const maxp=Math.max(...MG.map(a=>a.po));
+document.getElementById('at').innerHTML='<tr>'+COLS.map(([h,k])=>`<th data-k="${k??''}" class="${k==sk?'on':''}">${h}</th>`).join('')+'</tr>'+rows.map((a,i)=>`<tr class="${a.m==ME?'me':''}"><td>${i+1}</td><td><span class="nm">${a.m}</span><span class="tm">${[...a.teams].slice(-2).join(' · ')}</span></td><td>${a.s}</td><td>${a.w}-${a.l}</td><td>${pct(a.w,a.l)}</td><td class="f1">${a.rings||'–'}</td><td>${a.f2||'–'}</td><td>${a.f3||'–'}</td><td>${a.po}<span class="bar" style="width:${a.po/maxp*40}px"></span></td><td>${fmt(a.avg)}</td></tr>`).join('');
+document.querySelectorAll('#at th').forEach(th=>th.onclick=()=>{const k=th.dataset.k;if(!k)return;sd=k==sk?-sd:-1;sk=k;drawAT()})}
+drawAT();
+// awards
+const by=(arr,f)=>arr.reduce((a,b)=>f(b)>f(a)?b:a);
+const hiPF=by(all,r=>r.p),loPF=by(all,r=>-r.p);
+const bestNoRing=by(all.filter(r=>r.f!=1),r=>r.w/(r.w+r.l)*100+r.p/1e4);
+const worstChamp=by(champs.map((c,i)=>({...c,y:YRS[i]})),r=>-(r.w/(r.w+r.l))*100+r.p/1e4*-1);
+const robbed=by(all.filter(r=>r.f>6),r=>r.p);
+const ringless=by(MG.filter(a=>!a.rings),a=>a.w);
+const brides=by(MG.filter(a=>!a.rings),a=>a.f2*10+a.f3);
+const pos=by(MG,a=>a.po);
+const A=[
+['🏆','Ring Leaders',MG.filter(a=>a.rings==3).map(a=>a.m).join(', '),'Three titles apiece. Nobody else has more than two.'],
+['🚀','Highest-Scoring Season',`${hiPF.m}`,`${hiPF.t}, ${hiPF.y}: ${fmt(hiPF.p)} PF… and still finished ${ord(hiPF.f)}.`],
+['🔥','Longest Win Streak','Matthew','PassTheBlountLeVeon won 10 straight in 2022.'],
+['💥','Biggest Blowout','CJ','The Dipsters beat Skippers by 125.18 in Week 16, 2020.'],
+['😅','Closest Game Ever','Joe','Kollege over Skippers by 0.02 in Week 16, 2024. Two hundredths.'],
+['📈','Biggest Glow-Up','Matthew','Went 1-12 as Revis and Woodhead in 2013. Won it all in 2014.'],
+['🎯','Playoff Machine',pos.m,`${pos.po} playoff trips in ${pos.s} seasons.`],
+['🧱','Toughest Schedule Ever','Steve-o','Faced 137.56 points a week in 2024 and still made the top 3.'],
+];
+const R=[
+['💔','Most Wins, No Ring',ringless.m,`${ringless.w} career wins. Zero banners.`],
+['😬','Regular Season Hero',bestNoRing.m,`${bestNoRing.t} went ${bestNoRing.w}-${bestNoRing.l} in ${bestNoRing.y}… finished ${ord(bestNoRing.f)}.`],
+['🍀','Luckiest Champ',worstChamp.m,`${worstChamp.t} won it all at ${worstChamp.w}-${worstChamp.l} in ${worstChamp.y}. Banner doesn't show the record.`],
+['🧾','Robbed',robbed.m,`${robbed.t} scored ${fmt(robbed.p)} in ${robbed.y} and finished ${ord(robbed.f)}.`],
+['🧊','Coldest Season',loPF.m,`${loPF.t}, ${loPF.y}: ${loPF.w}-${loPF.l} with ${fmt(loPF.p)} PF.`],
+['🪦','Longest Losing Streak','Matthew','Revis and Woodhead lost 12 straight in 2013.'],
+['💀','Most Losses in a Season','Zachary','Sunday Service took 15 L\'s in 2022.'],
+['🥈','Always the Bridesmaid',brides.m,`${brides.f2} second-place and ${brides.f3} third-place finishes.`],
+];
+document.getElementById('aw').innerHTML=A.map(a=>card(a,'')).join('')+R.map(a=>card(a,'roast')).join('');
+function card([ic,h,w,d],c){return `<div class="aw ${c}"><div class="ic">${ic}</div><h3>${h}</h3><div class="who">${w}</div><div class="det">${d}</div></div>`}
+// profiles
+const ROAST={
+"CJ":"The commish. 3 rings, 3 runner-ups, 9 playoff trips. Suspiciously good at his own league.",
+"Matthew":"Went 1-12 in year one, then won three rings. Greatest glow-up in CFL history.",
+"Steve-o":"The first CFL champ. Three rings, and never changed his team name once. Respect.",
+"Andrew":"Two rings, one of them at 7-6 in 2016. The banner doesn't ask about the record.",
+"Tyler Duffy":"Co-commish. 8 playoff trips and the 2024 ring. Also owns a 2-12 season ('21).",
+"Skip & Collin":"Two managers, one ring. The 2021 champs posted the most points of any title team.",
+"Dylan":"Most wins in league history without a ring. Four top-3 finishes, zero trophies. Pain.",
+"Joe":"Two silvers ('17, '25) and a bronze ('19). Won the closest game ever by 0.02. The ring is coming.",
+"J":"Jeffy Manziel → The IR FACTORY. Runner-up in 2020. Still hunting.",
+"Derek":"Went 11-2 in year one and finished 3rd. Went 1-12 two years later. Range.",
+"Zachary":"Went 12-1 in 2017 and didn't win it. Went 1-13 in 2022. Four team names, zero rings.",
+"Justin":"Right Outta Here… and after 2019, he was.",
+"Andreas":"Three team names, 18-37. The Woonsocket Rockets never launched.",
+};
+function spark(a){const W=300,H=70,x=y=>12+(y-YRS[0])/(YRS.at(-1)-YRS[0])*(W-24),yy=f=>8+(f-1)/11*(H-16);
+let pts=YRS.filter(y=>a.hist[y]).map(y=>[x(y),yy(a.hist[y].f),a.hist[y].f,y]);
+let s=`<svg class="spark" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none"><line x1="0" x2="${W}" y1="${yy(6.5)}" y2="${yy(6.5)}" stroke="#24304f" stroke-dasharray="4 4"/>`;
+for(let i=1;i<pts.length;i++)if(pts[i][3]-pts[i-1][3]==1)s+=`<line x1="${pts[i-1][0]}" y1="${pts[i-1][1]}" x2="${pts[i][0]}" y2="${pts[i][1]}" stroke="#3b4a75" stroke-width="2"/>`;
+pts.forEach(p=>s+=`<circle cx="${p[0]}" cy="${p[1]}" r="${p[2]==1?6:4}" fill="${p[2]==1?'#f5c451':p[2]<=3?'#c9d2e3':p[2]<=6?'#6b7fb0':'#3b4a75'}"><title>${p[3]}: ${ord(p[2])}</title></circle>`);
+return s+'</svg>'}
+document.getElementById('pf').innerHTML=MG.slice().sort((a,b)=>b.rings-a.rings||b.s-a.s||b.pct-a.pct).map(a=>{
+const h=Object.entries(a.hist).map(([y,r])=>({...r,y}));const best=by(h,r=>-r.f*100+r.w),worst=by(h,r=>r.f*100-r.w);
+return `<div class="pf ${a.m==ME?'me':''}"><div class="top"><h3>${a.m}</h3><span class="rr">${'💍'.repeat(a.rings)}</span></div>
+<div class="names">${[...a.teams].join(' · ')} · ${Object.keys(a.hist)[0]}–${Object.keys(a.hist).at(-1).slice(2)}</div>
+<div class="stats"><div><b>${a.w}-${a.l}</b><span>Record</span></div><div><b>${pct(a.w,a.l)}</b><span>Win %</span></div><div><b>${a.po}/${a.s}</b><span>Playoffs</span></div><div><b>${Math.round(a.avg)}</b><span>Avg PF</span></div></div>
+${a.s>1?spark(a):''}
+${ROAST[a.m]?`<div class="roastline">${ROAST[a.m]}</div>`:''}
+<div class="bw">Best: <b>${best.y} · ${ord(best.f)} (${best.w}-${best.l})</b>${a.s>1?` &nbsp;·&nbsp; Worst: <b>${worst.y} · ${ord(worst.f)} (${worst.w}-${worst.l})</b>`:''}</div></div>`}).join('');
+// seasons
+let cur=YRS.at(-1);
+function drawS(){document.getElementById('tabs').innerHTML=YRS.slice().reverse().map(y=>`<button class="${y==cur?'on':''}" onclick="cur=${y};drawS()">${y}</button>`).join('');
+const rs=S[cur],mp=Math.max(...rs.map(r=>r.p));
+document.getElementById('season').innerHTML=`<div class="podium">${rs.slice(0,3).map((r,i)=>`<div class="p${i+1}"><small>${['🏆 Champion','🥈 Runner-up','🥉 Third'][i]}</small><b>${r.t}</b><div style="color:var(--mut);font-size:13px">${r.m} · ${r.w}-${r.l}</div></div>`).join('')}</div>
+<div class="panel tbl"><table><tr><th>Fin</th><th>Team</th><th>W-L</th><th>PF</th></tr>${rs.map(r=>`<tr class="${r.m==ME?'me':''}"><td class="${fc(r.f)}">${ord(r.f)}</td><td><span class="nm">${r.t}</span><span class="tm">${r.m}</span></td><td>${r.w}-${r.l}</td><td>${fmt(r.p)}<span class="bar" style="width:${r.p/mp*50}px"></span></td></tr>`).join('')}</table></div>`}
+drawS();
+</script>
+</body>
+</html>
